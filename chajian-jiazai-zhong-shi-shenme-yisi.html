@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>插件加载中是什么意思：I社作品启动时停在加载界面怎么判断</title>
+<meta name="description" content="插件加载中是什么意思：I社作品启动时停在加载界面怎么判断正常还是异常，插件加载失败的常见原因、排查顺序，以及怎么停用或卸载插件。相关作品仅支持 PC，没有手机版。">
+<link rel="canonical" href="https://wailianbot1.github.io/ygbzm-cn/chajian-jiazai-zhong-shi-shenme-yisi.html">
+<style>
+body{margin:0;background:#f4f6f8;color:#222;font:16px/1.85 "Microsoft YaHei","Helvetica Neue",Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 20px 60px;background:#fff;min-height:100vh}
+h1{font-size:1.6rem;line-height:1.4;margin:.4em 0 .6em}
+h2{font-size:1.2rem;border-left:4px solid #2e7d32;padding-left:10px;margin:1.6em 0 .6em}
+a{color:#1b5e20} ul,ol{padding-left:1.3em} li{margin:.35em 0}
+</style>
+</head>
+<body>
+<main>
+<article>
+<p><a href="/ygbzm-cn/">场景与系统拆解笔记首页</a></p>
+<h1>插件加载中是什么意思：I社作品启动时停在加载界面怎么判断</h1>
+<p>搜「插件加载中是什么意思」「插件加载失败如何处理」「加载的插件如何卸载」的人，多半是启动 AI少女、甜心选择2 或 Room Girl 时，看到窗口或日志里出现「插件加载中」一类的提示，游戏迟迟进不去，或者进去之后插件没有生效。这篇解释这个提示一般代表什么、正常和异常怎么区分，以及卡住时按什么顺序排查。</p>
+<h2>一、「插件加载中」一般代表什么</h2>
+<p>给 I社作品装插件，通常要先装插件加载器。加载器会在游戏启动的早期接管程序，然后逐个读取插件目录里的插件文件，把它们加载进游戏。启动画面、控制台窗口或日志文件里出现的「加载中」，就是加载器正在做这一步。</p>
+<p>所以这个提示本身不是报错。插件数量少的时候，它可能一闪而过；插件和资源比较多的时候，会停留几秒甚至更久。判断是否正常，主要看三件事：</p>
+<ul>
+<li><strong>停留时间</strong>：停留一会儿后继续进入标题画面，一般是正常的。</li>
+<li><strong>有没有报错</strong>：日志里如果在某个插件名后面出现错误信息，说明这个插件没有加载成功。</li>
+<li><strong>插件是否生效</strong>：进游戏后，插件对应的功能或设置面板能不能打开。</li>
+</ul>
+<p>加载器在启动时具体做了什么，可以看 <a href="https://ygbzm.cn/systems/plugin-loader-basics.html?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=ygbzm">插件加载器基础</a>。</p>
+<h2>二、一直停在加载界面，按顺序排查</h2>
+<ol>
+<li><strong>先等一会儿</strong>。第一次启动、或者刚装了很多插件时，加载时间会比平时长。</li>
+<li><strong>看日志</strong>。加载器一般会在游戏目录下生成日志文件，里面按顺序列出每个插件的加载结果。找到最后一条记录，就能判断卡在哪个插件上。</li>
+<li><strong>回想最近装了什么</strong>。如果是新加了某个插件之后才出现问题，先把这个插件移出插件目录，再启动一次。</li>
+<li><strong>确认插件和游戏对应</strong>。不同作品、不同版本的插件不一定通用，装错了可能导致加载失败。</li>
+<li><strong>确认加载器本身完整</strong>。加载器的核心文件要放在游戏主程序所在的目录，少了文件时插件不会被读取。</li>
+<li><strong>检查路径</strong>。游戏放在含有特殊字符或层级很深的目录里，有时也会引起读取问题。</li>
+</ol>
+<h2>三、插件加载失败的常见原因</h2>
+<ul>
+<li>插件文件放错了目录，或者外面多套了一层文件夹。</li>
+<li>插件版本和游戏版本不匹配。</li>
+<li>插件依赖的其他插件或库没有安装。</li>
+<li>同一个功能装了两个互相冲突的插件。</li>
+<li>下载的插件文件不完整，或者压缩包没有解压就直接放进去了。</li>
+</ul>
+<h2>四、怎么卸载或停用插件</h2>
+<ul>
+<li><strong>临时停用</strong>：把插件文件移出插件目录，或者改一下后缀名，加载器就不会读取它。这种方式方便以后恢复。</li>
+<li><strong>彻底卸载</strong>：确认不再需要后，再删除对应的插件文件。删除前最好先备份一份。</li>
+<li><strong>一次只动一个</strong>：排查冲突时，每次只停用一个插件，重启游戏看结果，才能确定是哪一个引起的问题。</li>
+</ul>
+<h2>五、平台说明</h2>
+<p>AI少女、甜心选择2、Room Girl 等 I社作品仅支持 PC（Windows），没有手机版，插件和加载器也只用于 Windows 电脑版。本笔记与 ILLUSION、ILLGAMES 无隶属关系，只整理插件加载方面的排查经验，不提供任何第三方下载。</p>
+<h2>六、相关页面</h2>
+<ul>
+<li><a href="https://ygbzm.cn/systems/plugin-loader-basics.html?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=ygbzm">插件加载器基础</a></li>
+<li><a href="https://ygbzm.cn/games/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=ygbzm">作品导览目录：甜心选择2、AI少女、RoomGirl、PlayHome</a></li>
+<li><a href="https://ygbzm.cn/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=ygbzm">伊路场景志首页</a></li>
+<li>更多中文资料：<a href="https://illusiong.com/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=ygbzm&amp;utm_content=chajian-jiazai">illusiong.com</a></li>
+</ul>
+</article>
+</main>
+</body>
+</html>
